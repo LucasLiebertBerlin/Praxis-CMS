@@ -1,0 +1,217 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║   🏥 PRAXIS DR. KLEIBER - VOLLSTÄNDIGES CMS                              ║
+║                                                                           ║
+║   Willkommen! Hier ist Ihre komplette Praxis-Website mit                ║
+║   EXTREMM vielen Anpassungsmöglichkeiten!                               ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+📋 SCHNELLSTART - 3 EINFACHE SCHRITTE:
+═══════════════════════════════════════════════════════════════════════════
+
+1️⃣  DATENBANK IMPORTIEREN
+   ────────────────────────────────────────────────────────────────────────
+   • Öffnen Sie phpMyAdmin: http://localhost/phpmyadmin
+   • Erstellen Sie Datenbank: "praxis_kleiber"
+   • Importieren Sie die Datei: database.sql
+   
+2️⃣  DATEIEN KOPIEREN
+   ────────────────────────────────────────────────────────────────────────
+   • Kopieren Sie alle Dateien nach: C:\xampp\htdocs\praxis-kleiber\
+   
+3️⃣  WEBSITE AUFRUFEN
+   ────────────────────────────────────────────────────────────────────────
+   • Frontend: http://localhost/praxis-kleiber/
+   • Admin-Login: http://localhost/praxis-kleiber/admin/login.php
+   
+   Standard-Login:
+   Benutzername: admin
+   Passwort: admin123
+   
+   ⚠️ WICHTIG: Ändern Sie das Passwort sofort nach dem ersten Login!
+
+═══════════════════════════════════════════════════════════════════════════
+
+📚 DOKUMENTATION:
+═══════════════════════════════════════════════════════════════════════════
+
+📖 README.md              → Vollständige Dokumentation
+📖 INSTALLATION.md        → Detaillierte Installationsanleitung
+📖 FEATURES.md            → Komplette Feature-Liste (100+ Optionen!)
+
+═══════════════════════════════════════════════════════════════════════════
+
+✨ WAS KANN DIESES CMS?
+═══════════════════════════════════════════════════════════════════════════
+
+✅ 100+ Einstellungsoptionen
+✅ 20 Admin-Module
+✅ Vollständig responsive
+✅ DSGVO-konform
+✅ All-Inkl kompatibel
+✅ Höchste Sicherheit
+
+ANPASSBAR:
+• Hero-Bereich (10 Optionen)
+• Design & Farben (50+ Optionen)
+• Öffnungszeiten (vollständig editierbar)
+• Leistungen (unbegrenzt)
+• News/Blog-System
+• Team-Verwaltung
+• Bewertungen
+• FAQs
+• Galerie
+• Kontaktformular
+• Newsletter
+• Termine
+• Impressum & Datenschutz
+• SEO-Einstellungen
+• Social Media
+• Google Maps
+• Und vieles mehr!
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎯 ERSTE SCHRITTE NACH INSTALLATION:
+═══════════════════════════════════════════════════════════════════════════
+
+1. ✅ Admin-Passwort ändern (Admin → Benutzer)
+2. ✅ Kontaktdaten eintragen (Admin → Einstellungen)
+3. ✅ Design anpassen (Admin → Design)
+4. ✅ Öffnungszeiten eintragen (Admin → Öffnungszeiten)
+5. ✅ Leistungen hinzufügen (Admin → Leistungen)
+6. ✅ Team-Mitglieder anlegen (Admin → Team)
+7. ✅ Impressum erstellen (Admin → Impressum & Datenschutz)
+8. ✅ Erste News veröffentlichen (Admin → Aktuelles)
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 DEPLOYMENT AUF ALL-INKL:
+═══════════════════════════════════════════════════════════════════════════
+
+Siehe INSTALLATION.md für detaillierte Anleitung!
+
+Kurzversion:
+1. Datenbank auf All-Inkl erstellen
+2. database.sql importieren
+3. Dateien per FTP hochladen
+4. config/config.php anpassen (Datenbankzugangsdaten)
+5. PHP-Version auf 8.0+ setzen
+6. HTTPS aktivieren
+7. Fertig!
+
+═══════════════════════════════════════════════════════════════════════════
+
+📁 PROJEKTSTRUKTUR:
+═══════════════════════════════════════════════════════════════════════════
+
+praxis-kleiber-website/
+│
+├── 📄 index.php                    → Startseite (Frontend)
+├── 📄 impressum.php                → Impressum-Seite
+├── 📄 datenschutz.php              → Datenschutz-Seite
+├── 📄 database.sql                 → Datenbank-Schema
+├── 📄 .htaccess                    → Apache-Konfiguration
+│
+├── 📁 config/
+│   └── 📄 config.php               → Hauptkonfiguration
+│
+├── 📁 admin/                       → Admin-Bereich
+│   ├── 📄 login.php                → Login-Seite
+│   ├── 📄 index.php                → Dashboard
+│   ├── 📄 hero.php                 → Hero-Bereich
+│   ├── 📄 infobox.php              → Info-Box
+│   ├── 📄 opening-hours.php        → Öffnungszeiten
+│   ├── 📄 services.php             → Leistungen
+│   ├── 📄 news.php                 → Aktuelles
+│   ├── 📄 team.php                 → Team
+│   ├── 📄 testimonials.php         → Bewertungen
+│   ├── 📄 faqs.php                 → FAQs
+│   ├── 📄 gallery.php              → Galerie
+│   ├── 📄 legal.php                → Impressum & Datenschutz
+│   ├── 📄 contact.php              → Kontakt
+│   ├── 📄 design.php               → Design-Einstellungen
+│   ├── 📄 settings.php             → Einstellungen
+│   ├── 📄 seo.php                  → SEO
+│   ├── 📄 messages.php             → Nachrichten
+│   ├── 📄 appointments.php         → Termine
+│   ├── 📄 newsletter.php           → Newsletter
+│   ├── 📄 users.php                → Benutzer
+│   ├── 📄 activity.php             → Aktivitätslog
+│   └── 📁 includes/
+│       ├── 📄 header.php           → Admin-Header
+│       └── 📄 footer.php           → Admin-Footer
+│
+├── 📁 uploads/                     → Upload-Verzeichnis (wird erstellt)
+│
+├── 📄 README.md                    → Hauptdokumentation
+├── 📄 INSTALLATION.md              → Installationsanleitung
+├── 📄 FEATURES.md                  → Feature-Liste
+└── 📄 START-HIER.txt               → Diese Datei
+
+═══════════════════════════════════════════════════════════════════════════
+
+🔒 SICHERHEIT:
+═══════════════════════════════════════════════════════════════════════════
+
+✅ CSRF-Schutz
+✅ SQL-Injection-Schutz (Prepared Statements)
+✅ XSS-Schutz (HTML-Escaping)
+✅ BCRYPT Passwort-Hashing
+✅ Session-Sicherheit
+✅ Dateiupload-Filter
+✅ HTTP-Sicherheitsheader
+✅ Aktivitätsprotokollierung
+
+═══════════════════════════════════════════════════════════════════════════
+
+❓ HÄUFIGE FRAGEN:
+═══════════════════════════════════════════════════════════════════════════
+
+Q: Wie ändere ich das Admin-Passwort?
+A: Admin → Benutzer → Admin-Benutzer bearbeiten
+
+Q: Wie füge ich Leistungen hinzu?
+A: Admin → Leistungen → Formular rechts ausfüllen
+
+Q: Wie ändere ich die Farben?
+A: Admin → Design → Farben-Sektion
+
+Q: Wie erstelle ich das Impressum?
+A: Admin → Impressum & Datenschutz → Text einfügen
+
+Q: Funktioniert es auf All-Inkl?
+A: Ja, 100% kompatibel! Siehe INSTALLATION.md
+
+Q: Brauche ich Programmierkenntnisse?
+A: Nein! Alles über das Admin-Panel steuerbar.
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 TIPPS:
+═══════════════════════════════════════════════════════════════════════════
+
+• Nutzen Sie die Vorschau-Buttons im Admin-Bereich
+• Erstellen Sie regelmäßig Backups (Datenbank + Dateien)
+• Verwenden Sie starke Passwörter
+• Aktivieren Sie HTTPS auf dem Live-Server
+• Nutzen Sie das Aktivitätslog zur Fehlersuche
+• Testen Sie alle Funktionen lokal vor dem Live-Gang
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎉 VIEL ERFOLG MIT IHRER PRAXIS-WEBSITE!
+═══════════════════════════════════════════════════════════════════════════
+
+Bei Fragen oder Problemen:
+1. Lesen Sie die README.md
+2. Prüfen Sie INSTALLATION.md
+3. Schauen Sie ins Aktivitätslog (Admin → Aktivitätslog)
+
+═══════════════════════════════════════════════════════════════════════════
+
+Version 1.0.0 - Vollständiges CMS mit 100+ Anpassungsoptionen
+Entwickelt für Praxis Dr. Kleiber
+
+═══════════════════════════════════════════════════════════════════════════

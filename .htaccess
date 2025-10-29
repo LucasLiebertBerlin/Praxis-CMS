@@ -1,0 +1,96 @@
+# Praxis Dr. Kleiber - Apache-Konfiguration
+# Sicherheit und URL-Rewriting
+
+# PHP-Einstellungen
+<IfModule mod_php.c>
+    php_value upload_max_filesize 5M
+    php_value post_max_size 6M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+</IfModule>
+
+# Zeichensatz
+AddDefaultCharset UTF-8
+
+# HTTPS erzwingen (auskommentiert für lokale Entwicklung)
+# <IfModule mod_rewrite.c>
+#     RewriteEngine On
+#     RewriteCond %{HTTPS} off
+#     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# Sicherheitsheader
+<IfModule mod_headers.c>
+    # XSS-Schutz
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # Clickjacking-Schutz
+    Header set X-Frame-Options "SAMEORIGIN"
+    
+    # MIME-Type-Sniffing verhindern
+    Header set X-Content-Type-Options "nosniff"
+    
+    # Referrer-Policy
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Content-Security-Policy (anpassen nach Bedarf)
+    # Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';"
+</IfModule>
+
+# Verzeichnis-Listing deaktivieren
+Options -Indexes
+
+# Zugriff auf sensible Dateien verbieten
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<FilesMatch "\.(sql|log|ini|conf|bak)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# config-Verzeichnis schützen
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^config/ - [F,L]
+</IfModule>
+
+# Kompression aktivieren
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Browser-Caching
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 year"
+</IfModule>
+
+# URL-Rewriting für saubere URLs
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # Trailing Slash entfernen
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [R=301,L]
+    
+    # Wartungsmodus (auskommentiert)
+    # RewriteCond %{REQUEST_URI} !^/maintenance\.php$
+    # RewriteRule ^(.*)$ /maintenance.php [R=302,L]
+</IfModule>
+
+# Fehlerseiten
+ErrorDocument 404 /404.php
+ErrorDocument 403 /403.php
+ErrorDocument 500 /500.php
